@@ -1,6 +1,6 @@
 Welcome to the **TIMETUBE** **WIKI**!
 
-Here are Some Helpful Links to explain FauxTube's Purpose 
+Here are Some Helpful Links to explain TimeTube's Purpose 
 
 ## [Feature List](https://github.com/leonphoenix21/FAUXTUBE/wiki/Feature-List)
 Displays minimum viable Product(MVP) features for the site
